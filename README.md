@@ -1,7 +1,7 @@
 # 📊 Mobile Sales Report
 
 ## 1. Title  
-**Project:** Mobile Sales Dashboard  
+**Project:** Power BI Sales Analytics Dashboard for Mobile Products
 
 ## 2. Executive Summary  
 This Power BI dashboard provides a comprehensive overview of mobile sales performance across different product categories, regions, and time periods. It enables data-driven decision-making by presenting key performance indicators (KPIs), trends, and insights in an interactive and visually appealing format.
