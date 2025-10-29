@@ -1,41 +1,89 @@
-# 📊 Mobile Sales Report
+# 📊 Mobile Store Sales Dashboard – Power BI  
 
-## 1. Title  
-**Project:** Power BI Sales Analytics Dashboard for Mobile Products
-
-## 2. Executive Summary  
-This Power BI dashboard provides a comprehensive overview of mobile sales performance across different product categories, regions, and time periods. It enables data-driven decision-making by presenting key performance indicators (KPIs), trends, and insights in an interactive and visually appealing format.
-
-## 3. Business Problem  
-The company lacked a centralized view of sales performance, making it difficult to identify top-performing products, understand regional sales trends, and monitor revenue growth. The goal was to design a dashboard that could help management track sales in real time and uncover actionable insights.
-
-## 4. Methodology  
-- **Data Collection:** Imported raw data containing product names, categories, revenue, quantity sold, and regions.  
-- **Data Cleaning:** Removed duplicates, handled missing values, and standardized data fields using Power Query.  
-- **Data Modeling:** Created relationships between sales, products, and regional tables for seamless interaction.  
-- **Visualization:** Built interactive charts and KPIs using Power BI visuals such as bar charts, line charts, and slicers.  
-- **Analysis:** Applied DAX measures to calculate total sales, profit margins, and product-wise performance.
-
-## 5. Skills Demonstrated  
-- Data Cleaning & Transformation (Power Query)  
-- Data Modeling (Relationships & Star Schema)  
-- DAX Formulas (Calculated Columns & Measures)  
-- Dashboard Design & Visualization  
-- Business Insight Generation  
-- Power BI Publishing & Interactivity
-
-## 6. Results & Business Recommendation  
-- Identified **top-selling mobile models** and **underperforming regions**.  
-- Revealed **seasonal trends** affecting sales performance.  
-- Provided actionable recommendations to **optimize inventory** and **focus marketing efforts** on high-performing areas.
-
-## 7. Next Steps  
-- Integrate **real-time data updates** using Power BI service.  
-- Add **forecasting features** using Power BI predictive analytics.  
-- Expand dashboard scope to include **customer demographics** and **profitability analysis**.
+## 📝 Project Title  
+**Power BI Sales Analytics Dashboard for Mobile Products**
 
 ---
 
-### 🧠 Author  
-**Mohd Farhan Agha**    
-[LinkedIn](https://www.linkedin.com/in/mohd-farhan-agha-5a819223b) 
+## 📘 Executive Summary  
+This Project present an **interactive Power BI dashboard** that analyzes the sales performance of a mobile store across major Indian cities.  
+It provides insights into **total sales**, **customer behavior**, **payment trends**, and **overall business performance**, helping decision-makers identify **high-performing regions** and refine their **sales strategies** effectively.
+
+---
+
+## 💼 Business Problem  
+The company lacked a centralized view of sales data, making it challenging to:  
+- Identify top-performing products and cities  
+- Track revenue growth in real time  
+- Understand sales patterns and customer preferences  
+
+To address this, a Power BI dashboard was developed to consolidate sales information, automate data insights, and support data-driven decision-making.
+
+---
+
+## ⚙️ Methodology  
+- **Data Collection:** Imported raw data containing product details, categories, sales revenue, quantities, and regions.  
+- **Data Cleaning:** Removed duplicates, handled missing values, and standardized fields using **Power Query**.  
+- **Data Modeling:** Built relationships between sales, product, and region tables for seamless interactivity.  
+- **Visualization:** Designed interactive visuals and KPIs using **Power BI** components such as bar charts, maps, line charts, and slicers.  
+- **Analysis:** Created **DAX measures** to calculate total sales, profit margins, and category-wise performance.
+
+---
+
+## 🧠 Key Insights  
+| Metric | Insight |
+|--------|----------|
+| 💰 **Total Sales** | ₹769M |
+| 🛒 **Total Quantity Sold** | 19K |
+| 📦 **Total Transactions** | 4K |
+| 💸 **Average Price** | ₹40K |
+| 🏙️ **Top City by Sales** | Delhi – ₹204M |
+| ⭐ **Most Common Rating** | 5 Stars |
+
+---
+
+## 🧩 Dashboard Features  
+- 🗺️ **Sales by City (Map View):** Visualize regional performance across India.  
+- 📅 **Month-wise Quantity Analysis:** Track seasonal demand patterns.  
+- 🏆 **Top 5 Cities by Sales:** Identify high-revenue locations.  
+- 💳 **Payment Method Breakdown:** Understand customer payment preferences.  
+- ⭐ **Customer Ratings Distribution:** Measure customer satisfaction.  
+- 🧭 **Interactive Filters:** Filter data by Month, Brand, Payment Method, and Day.
+
+---
+
+## 🛠️ Tools & Technologies  
+- **Power BI Desktop** – Data visualization & dashboard design  
+- **Microsoft Excel** – Data cleaning & preprocessing  
+- **DAX (Data Analysis Expressions)** – Calculations & KPIs  
+- **Data Modeling** – Relationship management between datasets  
+
+---
+
+## 🎯 Results & Business Recommendations  
+- Identified **top-selling mobile models** and **underperforming regions**.  
+- Revealed **seasonal sales trends** impacting performance.  
+- Provided insights to **optimize inventory** and **target high-performing regions** for marketing.  
+
+---
+
+## 🚀 Next Steps  
+- Integrate **real-time data refresh** via Power BI Service.  
+- Implement **forecasting** with Power BI predictive analytics.  
+- Extend dashboard to include **customer demographics** and **profitability analysis**.
+
+---
+
+
+# 👨‍💻 About Me  
+
+**Mohd Farhan Agha**  
+Aspiring **Data Analyst** passionate about transforming raw data into actionable insights using tools like **Power BI**, **Excel**, **Tableau** and **SQL**.  
+Completed **MBA in Finance and Marketing (2025)** and currently focusing on **Data Analytics** to uncover business insights and support data-driven decisions.
+
+### 💼 Connect with me:  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohd-farhan-agha-5a819223b)
+
+---
+
+⭐ *If you found this dashboard useful, don't forget to star this repository!*
